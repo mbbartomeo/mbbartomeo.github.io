@@ -16,13 +16,12 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23692721%22/><text x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22%23B78953%22 font-family=%22sans-serif%22 font-weight=%22700%22>MB</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
   --amber:#b78953; --amber-soft:#d4a979; --crimson:#964734; --maple:#692721; --moss:#4c563f; --lagoon:#243533;
   --ivory:#f6f1ea; --paper:#fffdf9; --ink:#1f2a28; --muted:#5f6a66; --line:#e3d8c9; --light:#f3ece2; --soft:#d9d3c8;
   --font:"Montserrat","Helvetica Neue",Arial,sans-serif;
-  --script:"Great Vibes","Brush Script MT",cursive;
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
@@ -31,7 +30,6 @@ a{color:inherit}
 img{max-width:100%;display:block}
 :focus-visible{outline:2px solid var(--amber);outline-offset:3px}
 .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
-.script{font-family:var(--script);font-weight:400;letter-spacing:0;text-transform:none}
 
 header{position:sticky;top:0;z-index:5;background:var(--lagoon);color:var(--light)}
 nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0}
@@ -44,11 +42,10 @@ nav div a:hover{opacity:1;color:var(--amber-soft)}
 .hero{background:var(--lagoon);color:var(--light);padding-bottom: 38px;}
 .hero-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(2rem,5vw,4.5rem);align-items:center;height:clamp(460px,62vh,540px);padding:2.2rem 0}
 .hero-text{position:relative;padding-top:1.6rem}
-.hero-text::before{content:"";position:absolute;top:-.4rem;left:0;width:96px;height:40px;background:radial-gradient(circle,var(--amber) 1.3px,transparent 1.6px) 0 0/16px 16px;opacity:.55}
 .where{color:var(--amber-soft);font-weight:500;margin-bottom:.6rem}
-h1 .script{display:block;color:var(--amber-soft);font-size:clamp(2rem,4vw,2.8rem);line-height:1}
-h1 strong{display:block;font-weight:800;font-size:clamp(2.2rem,4.8vw,3.5rem);line-height:1;letter-spacing:.14em;text-transform:uppercase;margin:.15rem 0 .9rem}
+h1 strong{display:block;font-weight:800;font-size:clamp(2.2rem,4.8vw,3.5rem);line-height:1;letter-spacing:.08em;text-transform:uppercase;margin:.15rem 0 .9rem}
 h1 mark{display:inline-block;background:var(--amber);color:var(--lagoon);padding:.35rem .95rem;font-size:clamp(.9rem,1.4vw,1rem);font-weight:700}
+.claim{margin-top:1.2rem;font-weight:600;font-size:1.2rem;line-height:1.45;color:var(--amber-soft);max-width:34ch}
 .lead{margin:1.3rem 0 1.7rem;max-width:46ch;color:var(--soft)}
 .cta{display:flex;flex-wrap:wrap;gap:.8rem}
 .btn{display:inline-block;padding:.8rem 1.6rem;text-decoration:none;border:1.5px solid var(--amber);color:var(--amber-soft);font-weight:600;font-size:.92rem;transition:background .15s,color .15s}
@@ -82,11 +79,10 @@ h2::after{content:"";display:block;width:56px;height:3px;background:var(--amber)
 
 /* cómo trabajo */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;list-style:none;padding:0;counter-reset:step}
-.steps li{counter-increment:step;padding:2rem 1.7rem;color:var(--light);display:flex;flex-direction:column;gap:.6rem}
+.steps li{counter-increment:step;padding:1.4rem 1.5rem;color:var(--light);display:flex;flex-direction:column;gap:.6rem}
 .steps li::before{content:"0" counter(step);font-weight:800;font-size:2.2rem;line-height:1;color:var(--amber-soft)}
 .steps h3{font-weight:700;font-size:1.1rem}
 .steps p{font-size:.95rem;color:#efe7dc}
-.steps .ex{margin-top:auto;padding-top:.8rem;border-top:1px solid #ffffff2e;font-size:.88rem;font-style:italic}
 .s1{background:var(--crimson)}.s2{background:var(--maple)}.s3{background:var(--moss)}.s4{background:var(--lagoon)}
 
 /* sobre mí */
@@ -94,10 +90,8 @@ h2::after{content:"";display:block;width:56px;height:3px;background:var(--amber)
 .about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(2.5rem,7vw,6rem);align-items:center}
 .frame{position:relative;width:min(100%,360px);justify-self:center;margin:1.5rem 0 0 1.5rem}
 .frame::before{content:"";position:absolute;inset:-1.5rem 1.5rem 1.5rem -1.5rem;background:var(--lagoon)}
-.frame::after{content:"";position:absolute;right:-.8rem;top:-.8rem;width:22px;height:22px;border-radius:50%;border:5px solid var(--amber)}
 .frame img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
 .about-text{display:grid;gap:1rem;max-width:60ch}
-.about-text .script{font-size:2.6rem;line-height:1;color:var(--crimson)}
 .about-text em{font-weight:500;color:var(--maple)}
 .facts{border-top:1px solid var(--line);padding-top:1rem;display:grid;gap:.35rem;font-size:.95rem;color:var(--muted)}
 .facts b{color:var(--ink)}
@@ -113,7 +107,6 @@ h2::after{content:"";display:block;width:56px;height:3px;background:var(--amber)
 
 /* contacto */
 #contacto{background:var(--maple);color:var(--light);text-align:center}
-#contacto .script{font-size:clamp(3.4rem,8vw,5.5rem);line-height:1;color:var(--amber-soft)}
 #contacto h2::after{margin-inline:auto}
 #contacto p{max-width:52ch;margin:1rem auto 2rem;color:#efe2d6;font-style:italic;font-weight:500}
 #contacto .cta{justify-content:center}
@@ -126,6 +119,7 @@ footer{background:#1a2726;color:#c9c3b8;padding:1.6rem 0;font-size:.88rem;text-a
   .hero-photo{order:-1;height:auto;width:min(60%,220px);justify-self:center;margin:0 14px 14px 0}
   .about{grid-template-columns:1fr}
   nav b{display:none}
+  nav a[href="#como-trabajo"],nav a[href="#formacion"]{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shot img{transition:none}}
 </style>
@@ -143,7 +137,8 @@ footer{background:#1a2726;color:#c9c3b8;padding:1.6rem 0;font-size:.88rem;text-a
  <div class="wrap hero-in">
   <div class="hero-text">
     <p class="where">Buenos Aires · Remoto o híbrido</p>
-    <h1><span class="script">Hola, soy</span> <strong>Micaela</strong> <mark>Analista de datos junior</mark></h1>
+    <h1><strong>Micaela Bartomeo</strong> <mark>Analista de datos junior</mark></h1>
+    <p class="claim">Antes de sacar conclusiones, reviso si faltan datos.</p>
     <p class="lead">Preparo, analizo y visualizo datos con SQL, Python, Power BI y Excel para responder preguntas de negocio concretas. Me interesa especialmente el sector financiero.</p>
     <div class="cta">
       <a class="btn main" href="#proyectos">Ver proyectos</a>
@@ -167,6 +162,20 @@ footer{background:#1a2726;color:#c9c3b8;padding:1.6rem 0;font-size:.88rem;text-a
            Lanzamientos espaciales con SQL · SQL, SQLite -->
 
       <article class="project">
+        <a class="shot" href="https://lookerstudio.google.com/reporting/315532d8-2538-4a5b-80f5-9d38986ee7a6" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/proyecto-ecommerce.webp" alt="" loading="lazy"><span class="label">Datos sintéticos</span></a>
+        <div class="body">
+          <h3>Ventas y clientes de un e-commerce</h3>
+          <p class="insight">Un enero de $256 no era una caída de ventas: probablemente faltaban registros.</p>
+          <p class="data">3.029 transacciones y 326 clientes generados con IA. Looker Studio y Google Sheets.</p>
+          <ul class="found">
+            <li>Buenos Aires concentró 111 clientes y más de un tercio de los ingresos.</li>
+            <li>Mercado Pago y transferencia sumaron el 55% de las transacciones.</li>
+          </ul>
+          <a class="go" href="https://lookerstudio.google.com/reporting/315532d8-2538-4a5b-80f5-9d38986ee7a6" target="_blank" rel="noopener">Ver dashboard</a>
+        </div>
+      </article>
+
+      <article class="project">
         <a class="shot" href="https://drive.google.com/file/d/1RH60jA-N6j5hJWoRO0QcwJTzCDZis9pm/view" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/proyecto-ong.webp" alt="" loading="lazy"><span class="label">Datos reales</span></a>
         <div class="body">
           <h3>Gastos y donaciones de una ONG</h3>
@@ -184,27 +193,13 @@ footer{background:#1a2726;color:#c9c3b8;padding:1.6rem 0;font-size:.88rem;text-a
         <a class="shot" href="https://canva.link/rj7ej78lntsthp4" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/proyecto-focos.webp" alt="" loading="lazy"><span class="label">Datos de la NASA</span></a>
         <div class="body">
           <h3>Focos térmicos en Sudamérica</h3>
-          <p class="insight">De día, una de cada nueve detecciones tiene baja confianza.</p>
+          <p class="insight">De día, la baja confianza sube del 6,7% general al 11,1%.</p>
           <p class="data">55.233 detecciones VIIRS de NASA FIRMS, del 13 al 20 de enero de 2026. Power BI y Google Sheets.</p>
           <ul class="found">
             <li>El 93% de las detecciones tuvo confianza nominal o alta.</li>
-            <li>En las diurnas, la baja confianza subió al 11,1%, frente al 6,7% del total.</li>
+            
           </ul>
           <a class="go" href="https://canva.link/rj7ej78lntsthp4" target="_blank" rel="noopener">Ver presentación</a>
-        </div>
-      </article>
-
-      <article class="project">
-        <a class="shot" href="https://lookerstudio.google.com/reporting/315532d8-2538-4a5b-80f5-9d38986ee7a6" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/proyecto-ecommerce.webp" alt="" loading="lazy"><span class="label">Datos sintéticos</span></a>
-        <div class="body">
-          <h3>Ventas y clientes de un e-commerce</h3>
-          <p class="insight">Un enero de $256 no era una caída de ventas: probablemente faltaban registros.</p>
-          <p class="data">3.029 transacciones y 326 clientes generados con IA. Looker Studio y Google Sheets.</p>
-          <ul class="found">
-            <li>Buenos Aires concentró 111 clientes y más de un tercio de los ingresos.</li>
-            <li>Mercado Pago y transferencia sumaron el 55% de las transacciones.</li>
-          </ul>
-          <a class="go" href="https://lookerstudio.google.com/reporting/315532d8-2538-4a5b-80f5-9d38986ee7a6" target="_blank" rel="noopener">Ver dashboard</a>
         </div>
       </article>
     </div>
@@ -215,13 +210,13 @@ footer{background:#1a2726;color:#c9c3b8;padding:1.6rem 0;font-size:.88rem;text-a
   <div class="wrap">
     <div class="title">
       <h2>Cómo trabajo</h2>
-      <p>Cuatro pasos que repito en cada análisis, con un ejemplo de mis proyectos.</p>
+      <p>Cuatro pasos que repito en cada análisis.</p>
     </div>
     <ol class="steps">
-      <li class="s1"><h3>Limpiar</h3><p>Unifico criterios y busco duplicados, faltantes y errores de registro antes de analizar.</p><p class="ex">En el e-commerce, un enero de $256 resultó ser un probable faltante de datos.</p></li>
-      <li class="s2"><h3>Modelar</h3><p>Diseño el modelo y la base para que el análisis parta de datos confiables.</p><p class="ex">Modelo entidad-relación y base en SQL para las donaciones de la ONG.</p></li>
-      <li class="s3"><h3>Visualizar</h3><p>Armo tableros en los que cada gráfico responde una pregunta concreta.</p><p class="ex">Dashboard en Power BI con 55.233 detecciones satelitales.</p></li>
-      <li class="s4"><h3>Recomendar</h3><p>Traduzco los resultados a lenguaje simple, con cifras y un próximo paso claro.</p><p class="ex">Revisar las acciones de noviembre, el mes con más clientes nuevos.</p></li>
+      <li class="s1"><h3>Limpiar</h3><p>Unifico criterios y busco duplicados, faltantes y errores de registro antes de analizar.</p></li>
+      <li class="s2"><h3>Modelar</h3><p>Diseño el modelo y la base para que el análisis parta de datos confiables.</p></li>
+      <li class="s3"><h3>Visualizar</h3><p>Armo tableros en los que cada gráfico responde una pregunta concreta.</p></li>
+      <li class="s4"><h3>Recomendar</h3><p>Traduzco los resultados a lenguaje simple, con cifras y un próximo paso claro.</p></li>
     </ol>
   </div>
 </section>
@@ -230,7 +225,6 @@ footer{background:#1a2726;color:#c9c3b8;padding:1.6rem 0;font-size:.88rem;text-a
   <div class="wrap about">
     <div class="frame"><img src="images/sobre-mi.webp" alt="Micaela Bartomeo" loading="lazy"></div>
     <div class="about-text">
-      <p class="script" aria-hidden="true">Quién soy</p>
       <h2>Sobre mí</h2>
       <p>Estudio la Tecnicatura en Ciencia de Datos y busco mi primera experiencia como analista de datos o BI junior, con especial interés en el sector financiero.</p>
       <p>Mi interés empezó con una planilla para entender los gastos de mi casa. Ahí vi que <em>un dato bien ordenado cambia una decisión</em>, y quise dedicarme a eso.</p>
@@ -260,7 +254,7 @@ footer{background:#1a2726;color:#c9c3b8;padding:1.6rem 0;font-size:.88rem;text-a
 
 <section id="contacto">
   <div class="wrap">
-    <h2 class="script">¿Hablamos?</h2>
+    <h2>¿Hablamos?</h2>
     <p>Si buscás a alguien que ordene los datos antes de sacar conclusiones, me encantaría conocer tu equipo.</p>
     <div class="cta">
       <a class="btn main" href="mailto:micaelabelenbartomeo@gmail.com">Escribime</a>
